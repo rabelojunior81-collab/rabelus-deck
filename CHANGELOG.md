@@ -13,3 +13,6 @@ Added bilingual introductions and the accessible three-profile simulator.
 
 ## 2026-12-12 • EVT-0004
 Added history and publication checks, sprint ledger and Pages workflow.
+
+## 2026-12-12 • 0.1.0 • EVT-0005 / EVT-0006
+Published the research preview. Verified public interaction and rejection of synthetic privacy and history violations. Closed SPR-000 and returned design questions to Brainstorm.

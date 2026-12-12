@@ -24,3 +24,9 @@ SES-0001 owns bootstrap. Task order follows the approved plan.
 | 018 | Validate public preview and clean clone |
 | 019 | Record retrospective |
 | 020 | Release claims and prepare Brainstorm handoff |
+
+## Closeout • 016–020
+
+Created the public repository, enabled Pages, Discussions and secret scanning with push protection. [Validation record](../../../records/validations/TEST-0001.md) covers clean checkout and release candidate.
+
+Retrospective: separating the browser demo from hardware allowed repeatable verification. Intermittent GitHub API timeouts required checking final state separately. Keep deployment evidence distinct from local checks. Next sprint should test handoff across clients and decide the physical test boundary before writing runtime code.
