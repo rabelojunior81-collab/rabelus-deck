@@ -1,7 +1,23 @@
-# Contributing
+# Como contribuir
 
-Start with [the field guide](docs/index.md) and [code of conduct](CODE_OF_CONDUCT.md). Open an issue with a reproducible, sanitized example. Use a topic branch, a session record, Conventional Commits and one reviewable change per PR. Update both introductions when scope changes. Contributions use the MIT license.
+Leia o [guia](docs/index.md) e o [código de conduta](CODE_OF_CONDUCT.md). Abra uma issue sanitizada, reserve uma tarefa e use ramo próprio com Conventional Commits. Envie uma mudança revisável por PR sob a licença MIT. Escreva em PT-BR e mantenha a apresentação inglesa equivalente.
 
-Run python3 tools/check.py from the root with Python 3.10+ and Git. For the browser suite install playwright-core in a temporary directory, set NODE_PATH to its node_modules and CHROMIUM to the Chromium executable, then run node tests/site.cjs with the full local preview URL. Review narrow and wide layouts and keyboard focus.
+## Verificação local
 
-For a handoff, start from STATUS.md and document outstanding assumptions. Never attach machine dumps.
+Na raiz, com Git, Python 3.10+, Node estável atualizado, npm e Chromium, prepare o índice apenas com os arquivos revisados. Substitua a base se necessário.
+
+~~~sh
+git diff --cached --check
+python3 tools/check.py origin/main
+python3 -W error -m unittest discover -s tests -p quality.py
+npm ci --ignore-scripts
+npm audit
+node --check website/deck.js
+CHROMIUM="$(command -v chromium)" node tests/site.cjs "file://$PWD/website/index.html"
+~~~
+
+Inspecione capas, links e navegação por teclado. Revise versões, logs e anotações do GitHub. **Aviso ou falha reprova.** Corrija e repita. Solicite revisão do mantenedor diante de bloqueio ou ambiguidade. Registre o resultado, atualize STATUS.md e preserve o histórico.
+
+## English
+
+Start from STATUS.md. Use a topic branch, a session record and a focused PR. Run the commands above against the target branch. Review dependencies and deployment logs. Any warning or failure blocks acceptance. Fix and retest, or ask the maintainer for review if blocked or uncertain. Never attach raw input traces.

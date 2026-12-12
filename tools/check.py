@@ -15,7 +15,7 @@ require({p for p in paths if p.startswith('website/')} == site, 'Unexpected Page
 require({'AGENTS.md','STATUS.md','CHANGELOG.md','SECURITY.md','README.md','LICENSE'} <= paths, 'Missing core file')
 for p in sorted(paths):
     require(re.fullmatch(r'[\w./-]+',p) and not re.search(r'(^|/)(\.local|\.env|node_modules|private|secrets)(/|\.|$)',p,re.I),p)
-    require(Path(p).suffix in {'.md','.py','.cjs','.json','.yml','.html','.css','.js'} or p in {
+    require(Path(p).suffix in {'.md','.py','.cjs','.json','.yml','.html','.css','.js','.svg'} or p in {
         '.editorconfig','.gitattributes','.gitignore','LICENSE','.github/CODEOWNERS'}, p)
     require(git('ls-files','-s','--',p).startswith(b'100'),p)
     data = git('show', ':'+p)

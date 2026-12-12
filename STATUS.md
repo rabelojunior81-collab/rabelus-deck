@@ -1,5 +1,5 @@
-# 0.1.0 • Foundation complete
+# 0.2.0 • Revisão da fundação
 
-SPR-000 closed. No active ownership. Read AGENTS.md and [test results](records/validations/TEST-0001.md). Compare main with v0.1.0 and inspect subsequent events before opening the next session.
+PT-BR é o padrão. [SPR-001](planning/sprints/001-quality/README.md) e [TEST-0002](records/validations/TEST-0002.md) documentam as mudanças. A entrega depende de aprovação no [PR 4](https://github.com/rabelojunior81-collab/rabelus-deck/pull/4), auditoria de implantação e tag v0.2.0. Consulte a publicação e os eventos posteriores antes de assumir tarefas.
 
-Next: revisit [BRAIN-0001](docs/brainstorm/BRAIN-0001.md) with the owner. Prioritize reversible host routing, profile selection and device isolation. EXP-0001 remains planned. No hardware writes or service installation approved.
+Após a entrega, retomar [BRAIN-0001](docs/brainstorm/BRAIN-0001.md) com o mantenedor. Priorizar roteamento reversível, seleção de perfis e isolamento. EXP-0001 segue planejado. Nenhuma autorização para gravar no dispositivo ou instalar serviços.

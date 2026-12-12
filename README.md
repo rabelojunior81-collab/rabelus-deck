@@ -1,34 +1,71 @@
-# Rabelus Deck_
+[![Rabelus Deck • Seis teclas. Um dial. Seu Linux.](branding/deck-pt.svg)](https://rabelojunior81-collab.github.io/rabelus-deck/)
 
-**Six keys and a dial for your Linux workspace.** An independent Rabelus Lab project for the [Omarchy](https://omarchy.org/) community.
+<p align="center"><strong>Português (Brasil)</strong>　·　<a href="README.en.md">English</a></p>
 
-[Try the interactive deck](https://rabelojunior81-collab.github.io/rabelus-deck/) · [Português](README.pt-BR.md) · [Research](docs/index.md) · [Roadmap](ROADMAP.md)
+<p align="center">
+<a href="https://github.com/rabelojunior81-collab/rabelus-deck/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/rabelojunior81-collab/rabelus-deck?style=flat-square&amp;color=a5df87&amp;label=vers%C3%A3o"></a>
+<a href="https://github.com/rabelojunior81-collab/rabelus-deck/actions/workflows/pages.yml"><img alt="Verificação e publicação" src="https://github.com/rabelojunior81-collab/rabelus-deck/actions/workflows/pages.yml/badge.svg?branch=main"></a>
+<img alt="Omarchy e Hyprland" src="https://img.shields.io/badge/Omarchy-Hyprland-93bcff?style=flat-square">
+<a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-f6b879?style=flat-square"></a>
+</p>
 
-## 0.1.0 · Research preview
+<p align="center"><a href="https://rabelojunior81-collab.github.io/rabelus-deck/"><strong>▶ Experimentar o simulador</strong></a>　·　<a href="docs/index.md">Caderno de pesquisa</a>　·　<a href="https://github.com/rabelojunior81-collab/rabelus-deck/discussions">Conversar com a comunidade</a></p>
 
-Can the same dial adjust volume at the desktop, scrub a timeline in a studio and browse files in an editor? Choose Desktop, Studio or Code in the browser. Press a key, use the turn buttons or focus the dial and use the arrow keys. All feedback stays in the page.
+## Um botão de volume também pode percorrer arquivos?
 
-| Surface | Status |
-|---|---|
-| Browser simulator | Three illustrative profiles, keyboard and pointer controls |
-| Linux + Hyprland | HID enumeration observed for [1189:8890](hardware/devices/ch57x-1189-8890/README.md) |
-| Native actions, firmware writes, layer switching | Unverified and outside this release |
+Coloque a mão sobre um teclado de seis teclas. Ao sair do editor de áudio e abrir um projeto de código, o que você gostaria que mudasse sob seus dedos?
 
-## Run locally
+O **Rabelus Deck** investiga essa pergunta com um macro pad USB e o [Omarchy](https://omarchy.org/). Nosso primeiro protótipo cabe no navegador. Troque de perfil e veja como o mesmo gesto ganha funções diferentes.
 
-Open website/index.html directly or serve it from the repository root with Python 3.
+> [!TIP]
+> Escolha **Estúdio**, gire o dial e clique nele. Mude para **Código** e repita. A legenda mostra cada ação simulada. Também funciona com Tab, setas e Enter.
 
-~~~sh
+| Perfil | 01 · 02 | 03 · 04 | 05 · 06 | Girar / pressionar |
+|---|---|---|---|---|
+| 🟢 Mesa | Terminal · Navegador | Arquivos · Captura | Microfone · Janelas | Volume / Silenciar |
+| 🟠 Estúdio | Gravar · Marcar | Repetir · Cortar | Desfazer · Exportar | Linha do tempo / Reproduzir ou pausar |
+| 🔵 Código | Editor · Shell | Testes · Diferenças | Docs · Buscar | Arquivos / Selecionar |
+
+> [!IMPORTANT]
+> A prévia simula os comandos na página. Ela funciona sem hardware, sem permissões USB e sem instalar serviços. O controle físico ainda está em pesquisa.
+
+## O que descobrimos na bancada
+
+Um aparelho apareceu no Linux como dois teclados e controles de ponteiro. A quarta interface só recebe dados do computador. Essa diferença importa ao tentar associar cada gesto a uma ação única.
+
+| Evidência | Resultado | Onde conferir |
+|---|---|---|
+| 🟢 Observado | USB `1189:8890`, seis teclas, um dial e quatro interfaces HID | [Ficha do dispositivo](hardware/devices/ch57x-1189-8890/README.md) |
+| 🟡 Em investigação | Clique do dial, camadas, persistência e iluminação | [Protocolo de teste](records/experiments/EXP-0001.md) |
+| 🟣 Proposta | Perfis por aplicativo e integração com o Hyprland | [Brainstorm](docs/brainstorm/BRAIN-0001.md) |
+
+<details>
+<summary><strong>Por que identificar o dispositivo antes de criar atalhos?</strong></summary>
+
+Em outro teclado, as legendas de Print Screen e Scroll Lock estavam invertidas em relação aos códigos enviados. Um mapa específico corrigiu as duas teclas. No ambiente testado, F20 também controla o microfone. Antes de reservar teclas extras, precisamos conferir os símbolos e atalhos efetivos de cada sistema.
+
+[Consultar as oito linhas de pesquisa](docs/research/register.md)
+</details>
+
+## Experimente em casa
+
+Abra [website/index.html](website/index.html) no navegador a partir de um clone local. Para servir a prévia apenas na sua máquina, use Python 3 na raiz do projeto.
+
+```sh
+git clone https://github.com/rabelojunior81-collab/rabelus-deck.git
+cd rabelus-deck
 python3 tools/check.py
 python3 -m http.server 8080 --bind 127.0.0.1 --directory website
-~~~
+```
 
-Visit http://127.0.0.1:8080. No device permissions or runtime packages required.
+Acesse [localhost:8080](http://127.0.0.1:8080). Para reproduzir os testes de interação, consulte o [guia de contribuição](CONTRIBUTING.md).
 
-## Design under discussion
+## Ajude a desenhar o próximo perfil
 
-Device adapters could translate input into normalized events. A profile would select an action and an integration would invoke it. The first [experiment](records/experiments/EXP-0001.md) tests whether the controls can be identified reliably before that design is adopted.
+Qual função você manteria fixa em todos os aplicativos? [Compartilhe uma ideia](https://github.com/rabelojunior81-collab/rabelus-deck/discussions) ou [relate uma observação](https://github.com/rabelojunior81-collab/rabelus-deck/issues/new/choose) com modelo, ambiente e resultado. Remova dados pessoais e registros brutos de entrada.
 
-[Contribute](CONTRIBUTING.md) · [Governance](GOVERNANCE.md) · [Security](SECURITY.md) · [History](CHANGELOG.md) · [MIT](LICENSE)
+[Plano](ROADMAP.md) · [Estado atual](STATUS.md) · [Histórico](CHANGELOG.md) · [Governança](GOVERNANCE.md) · [Segurança](SECURITY.md) · [Conduta](CODE_OF_CONDUCT.md)
 
-Thanks to the [CH57x community](https://github.com/kriomant/ch57x-keyboard-tool) for publishing its protocol research. No official affiliation with Omarchy or the hardware vendor.
+---
+
+**Rabelus Lab** · Projeto independente para a comunidade Omarchy, sob [licença MIT](LICENSE). Agradecemos à [comunidade CH57x](https://github.com/kriomant/ch57x-keyboard-tool) pela pesquisa pública sobre o protocolo.

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 416" width="1120" height="416" role="img">
+<title>Rabelus Deck • Six keys. One dial. Your Linux.</title>
+<defs>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#303847"/></pattern>
+<linearGradient id="metal" x2="1" y2="1"><stop stop-color="#536175"/><stop offset="1" stop-color="#202937"/></linearGradient>
+<linearGradient id="cap" x2="0" y2="1"><stop stop-color="#343e51"/><stop offset="1" stop-color="#171e29"/></linearGradient>
+</defs>
+<rect width="1120" height="416" rx="22" fill="#10141b"/><rect width="1120" height="416" rx="22" fill="url(#dots)"/>
+<g font-family="monospace" fill="#e3e8f3">
+<path fill="#a5df87" d="M53 48h12v12H53zm12 12h12v12H65zM77 48h12v12H77z"/>
+<text x="105" y="68" letter-spacing="4" font-size="19">RABELUS LAB</text>
+<g font-size="99" font-weight="bold" letter-spacing="-6"><text x="48" y="184">Rabelus</text><text x="48" y="277" fill="#a5df87">Deck_</text></g>
+<text x="55" y="352" font-size="27">Six keys. One dial. Your Linux.</text>
+<g fill="none" stroke-width="3"><path stroke="#93bcff" d="M480 160h106l50-50h197"/><path stroke="#a5df87" d="M480 183h126l50-50h177"/><path stroke="#f6b879" d="M480 206h146l50 50h157"/></g>
+<g transform="translate(758 25)">
+<rect y="10" width="285" height="358" rx="27" fill="#080b10"/>
+<rect width="285" height="358" rx="27" fill="url(#metal)" stroke="#899bb2" stroke-width="2"/>
+<g transform="translate(22 22)"><rect y="6" width="115" height="62" rx="10" fill="#090e15"/><rect width="115" height="62" rx="10" fill="url(#cap)" stroke="#687287"/><g text-anchor="middle"><text x="57" y="22" font-size="13" fill="#a5df87">01</text><text x="57" y="46" font-size="15">Terminal</text></g></g><g transform="translate(148 22)"><rect y="6" width="115" height="62" rx="10" fill="#090e15"/><rect width="115" height="62" rx="10" fill="url(#cap)" stroke="#687287"/><g text-anchor="middle"><text x="57" y="22" font-size="13" fill="#a5df87">02</text><text x="57" y="46" font-size="15">Browser</text></g></g><g transform="translate(22 98)"><rect y="6" width="115" height="62" rx="10" fill="#090e15"/><rect width="115" height="62" rx="10" fill="url(#cap)" stroke="#687287"/><g text-anchor="middle"><text x="57" y="22" font-size="13" fill="#a5df87">03</text><text x="57" y="46" font-size="15">Files</text></g></g><g transform="translate(148 98)"><rect y="6" width="115" height="62" rx="10" fill="#090e15"/><rect width="115" height="62" rx="10" fill="url(#cap)" stroke="#687287"/><g text-anchor="middle"><text x="57" y="22" font-size="13" fill="#a5df87">04</text><text x="57" y="46" font-size="15">Capture</text></g></g><g transform="translate(22 174)"><rect y="6" width="115" height="62" rx="10" fill="#090e15"/><rect width="115" height="62" rx="10" fill="url(#cap)" stroke="#687287"/><g text-anchor="middle"><text x="57" y="22" font-size="13" fill="#a5df87">05</text><text x="57" y="46" font-size="15">Microphone</text></g></g><g transform="translate(148 174)"><rect y="6" width="115" height="62" rx="10" fill="#090e15"/><rect width="115" height="62" rx="10" fill="url(#cap)" stroke="#687287"/><g text-anchor="middle"><text x="57" y="22" font-size="13" fill="#a5df87">06</text><text x="57" y="46" font-size="15">Windows</text></g></g><circle cx="142" cy="292" r="48" fill="#141b24" stroke="#a2acbe" stroke-width="3"/><circle cx="142" cy="292" r="40" fill="url(#cap)" stroke="#505b70" stroke-dasharray="2 4"/><path d="M172 258l-14 16" stroke="#a5df87" stroke-width="5"/><path d="M65 285l-8 8 8 8m154-16 8 8-8 8" stroke="#a5df87" stroke-width="3" fill="none"/></g></g></svg>

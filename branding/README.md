@@ -1,3 +1,3 @@
-# Rabelus Lab visual language
+# Identidade visual
 
-The split wordmark, terminal cursor and six-key silhouette identify Deck. Use dark ink #10141b, light text #e3e8f3 and lime #a5df87. Pair profile colors with text. Preserve motion preferences. Inspired by [Omarchy](https://omarchy.org/), independently drawn in CSS.
+Assinatura em duas linhas, cursor e seis teclas. Fundo #10141b, texto #e3e8f3 e destaque #a5df87. Use texto com as cores e respeite movimento reduzido. Capas em SVG e dispositivo em CSS originais, com inspiração no [Omarchy](https://omarchy.org/).

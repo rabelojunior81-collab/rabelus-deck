@@ -1,7 +1,8 @@
-## Linked task and scope
+## Tarefa e escopo
 
-## Evidence, tests and rollback
+## Evidências, testes e reversão
 
-- [ ] Public data only, staged diff reviewed
-- [ ] Docs, event, changelog and status updated
-- [ ] Device effects disclosed
+- [ ] Índice revisado e dados públicos
+- [ ] Eventos, histórico e estado atualizados
+- [ ] Impacto no dispositivo documentado
+- [ ] Dependências atuais, zero avisos e zero falhas

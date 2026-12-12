@@ -1,16 +1,16 @@
-# Discovery register • 2026-12-12
+# Pesquisa inicial • 12/12/2026
 
-Sanitized reconstruction of the pre-project investigation. Raw photos and host logs stay private.
+Reconstrução sanitizada. Fotos e registros brutos permanecem privados.
 
-| ID | Evidence | Finding and limit |
+| Registro | Evidência | Resultado e limites |
 |---|---|---|
-| RES-0001 | Observed | Six blank keys, translucent plate, blue light and lower rotary control. No readable board revision. |
-| RES-0002 | Observed | Four HID interfaces. The OUT-only interface explains a missing input endpoint warning. See the device record. |
-| RES-0003 | Observed | Linux enumerated keyboard, consumer and mouse paths. Hyprland listed two keyboard entries. Enumeration cannot establish actual assignments. |
-| RES-0004 | Documented | [Supported devices](https://github.com/kriomant/ch57x-keyboard-tool#supported-macro-keyboards) lists 1189:8890 and six-key variants. Silicon remains unknown. |
-| RES-0005 | Documented | [Driver selection](https://github.com/kriomant/ch57x-keyboard-tool/blob/master/src/main.rs) links ch57x-2 to 8890. [Actions](https://github.com/kriomant/ch57x-keyboard-tool/blob/master/doc/actions.md) include chords, sequences and pointer controls. Upload is untested. No verified backup path. |
-| RES-0006 | Inferred | Removed switch shows two contacts and a center post. MX-style socket plausible. Fit, brand and safe interchangeability unknown. |
-| RES-0007 | Verified | A separate full keyboard emitted Scroll Lock for the Print legend and vice versa. Device-specific XKB correction restored capture. In a scrollable test both page keys worked. Local F20–22 resolve to microphone and touchpad functions. Inspect effective symbols before assigning shortcuts. |
-| RES-0008 | Proposed | Route validated device events to context-specific actions. Check duplicate interfaces, focus changes, held keys and unplug behavior first. |
+| RES-0001 | Observado | Seis teclas lisas, placa translúcida, luz azul e controle rotativo inferior. Revisão desconhecida. |
+| RES-0002 | Observado | Quatro interfaces HID. A interface apenas de saída explica o aviso de entrada ausente. Ver [ficha USB](../../hardware/devices/ch57x-1189-8890/README.md). |
+| RES-0003 | Observado | Linux enumerou teclado, multimídia e ponteiro. Hyprland listou dois teclados. Atribuições físicas pendentes. |
+| RES-0004 | Documentado | [Dispositivos compatíveis](https://github.com/kriomant/ch57x-keyboard-tool#supported-macro-keyboards) incluem 1189:8890 e variantes de seis teclas. Chip desconhecido. |
+| RES-0005 | Documentado | O [driver](https://github.com/kriomant/ch57x-keyboard-tool/blob/master/src/main.rs) vincula ch57x-2 a 8890. Há [combinações, sequências e ponteiro](https://github.com/kriomant/ch57x-keyboard-tool/blob/master/doc/actions.md). Gravação e recuperação sem validação. |
+| RES-0006 | Inferido | Dois contatos e pino central sugerem encaixe MX. Marca e compatibilidade pendentes. |
+| RES-0007 | Verificado | Outro teclado enviava Print e Scroll Lock invertidos. Ajuste XKB por dispositivo restaurou a captura. PgUp e PgDn funcionaram com texto rolável. F20–22 acionam microfone e touchpad no ambiente observado. |
+| RES-0008 | Proposto | Encaminhar eventos para perfis conforme o aplicativo. Testar duplicidade, foco, retenção e desconexão. |
 
-Recheck with Linux sysfs interface descriptors, hyprctl devices -j, hyprctl binds -j and xkbcli compile-keymap for the active layout. Sanitize before sharing. USB addresses and event numbers change on reconnect.
+Para reproduzir, confira os descritores sysfs, hyprctl devices -j, hyprctl binds -j e xkbcli compile-keymap com o layout ativo. Os endereços podem mudar após reconexão. Remova dados pessoais antes de compartilhar.

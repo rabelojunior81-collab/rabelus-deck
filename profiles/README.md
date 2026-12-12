@@ -1,3 +1,3 @@
-# Profiles
+# Perfis
 
-Future examples must use synthetic targets. Personal bindings stay local. The website contains illustrative labels only.
+Exemplos futuros usarão destinos sintéticos. Mapeamentos pessoais ficam fora do Git. O site contém apenas simulações.

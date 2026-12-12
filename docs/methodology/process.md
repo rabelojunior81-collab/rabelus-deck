@@ -1,9 +1,9 @@
-# From observation to release
+# Da ideia à publicação
 
-1. Capture IDEA in BRAIN, cite RES evidence and unresolved questions. Propose REQ with a user outcome. Resolve cross-cutting choices in ADR.
-2. Ready means SPEC includes scope, exclusions, risk, acceptance examples and rollback. Select a small vertical slice for SPR, assign TASK, owner, paths and dependencies. Use four-digit IDs within each type, with three digits for sprints. Reserve unique IDs through an issue before parallel work.
-3. Start SES from a recorded revision. Write a failing TEST for each behavior, implement the smallest change, refactor and rerun. For research use a predeclared EXP protocol. Record failures and corrections as separate EVT files. Never invent a red test retrospectively.
-4. Review staged files, run checks and attach sanitized evidence. Done means acceptance passed, docs match behavior, claims released and remaining risks named. Link PR, commit and REL in follow-up records.
-5. Review outcomes and surprises each sprint. Carry open questions to backlog. Append history, refresh STATUS and test recovery from a clean checkout.
+1. Antes • registre IDEA em BRAIN, cite evidências RES, dúvidas e resultados esperados em REQ. Registre decisões transversais em ADR.
+2. Preparação • SPEC define escopo, exclusões, risco, exemplos de aceite e reversão. Selecione uma entrega para SPR. Reserve TASK, caminhos e dependências em issue. Use quatro dígitos por tipo, três para sprint.
+3. Durante • abra SES com revisão de origem. Escreva TEST que reproduz a falta do comportamento, corrija, refatore e reteste. Para pesquisa, defina EXP antes da coleta. Registre desvios e correções em eventos EVT separados. Nunca invente falhas retroativas.
+4. Revisão • confira índice, metadados, dependências e controles. Aviso ou falha reprova. Documente causa, resolva e repita. Se houver bloqueio ou ambiguidade, solicite revisão do mantenedor. Anexe evidência sanitizada e vincule PR, commit e REL.
+5. Depois • registre retrospectiva, pendências e próximo passo. Acrescente o histórico, atualize STATUS, libere os recursos e verifique retomada em clone limpo.
 
-Concurrent work uses independent branches and event files. On collisions keep both records, renumber unpublished entries and reconcile shared append-only tails against main. Git orders merged history. Timestamps are observational. A session claim is coordination, not a distributed lock.
+Trabalho paralelo usa ramos e eventos independentes. Preserve as duas versões em conflitos. Renumere registros inéditos e reconcilie as adições sobre main. Git ordena o histórico integrado. Os horários são observacionais. Reservas coordenam trabalho e não impõem travas distribuídas.

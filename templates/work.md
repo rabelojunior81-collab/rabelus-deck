@@ -1,2 +1,3 @@
-# SPR / TASK / SPEC / ADR / EXP • identifier and state
-Owner, scope, exclusions, sources, dependencies, alternatives, decision, acceptance examples, failing test, implementation, verification, rollback, public evidence, retrospective and next step.
+# SPR / TASK / SPEC / ADR / EXP • identificador e estado
+
+Responsável, escopo, exclusões, fontes, dependências, alternativas, decisão, exemplos de aceite, reprodução, correção, verificação, reversão, evidência pública, retrospectiva e próximo passo.

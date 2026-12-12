@@ -35,3 +35,5 @@ figcaption{margin-top:38px;letter-spacing:.1em}
 footer{border-top:1px solid var(--line);justify-content:space-between}
 @media(max-width:850px){main{grid-template-columns:1fr;gap:40px}header,footer{font-size:11px;gap:10px}nav button{font-size:14px;padding:12px 10px}h1{font-size:16vw}p{font-size:17px}#board{padding:30px 24px}output{position:sticky;top:0}#encoder button{padding:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#language{color:var(--accent);border-bottom:1px solid}
+@media(max-width:480px){header{flex-wrap:wrap}strong{width:100%}header a{margin-right:10px}#keys button{font-size:13px}}

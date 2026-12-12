@@ -1,14 +1,16 @@
-# Security and data boundaries
+# Segurança e classificação
 
-Report privately via GitHub Security Advisories under Security → Report a vulnerability. If unavailable, ask for a private channel without disclosing details. Include minimal synthetic reproduction, impact and affected revision. Maintainers triage privately, coordinate a fix and publish an advisory after mitigation. Only the latest tagged foundation is maintained.
+Use Security → Report a vulnerability no GitHub para relatos privados. Se indisponível, solicite um canal privado sem expor detalhes. Inclua reprodução sintética mínima, impacto e revisão afetada. A equipe fará triagem privada, coordenará a correção e publicará um aviso após mitigação. Mantemos apenas a versão mais recente.
 
-| Class | Examples | Handling |
+| Classe | Exemplos | Tratamento |
 |---|---|---|
-| PUBLIC | Reviewed docs, synthetic fixtures, source | Eligible for Git and review |
-| INTERNAL | Drafts, unreviewed decisions | Local only under .local |
-| PRIVATE | Device traces, serials, photos, paths, personal bindings | Keep offline, minimize retention |
-| SECRET | Tokens, signing keys | External credential store only |
+| PUBLIC | Código, textos revisados, dados sintéticos | Git após revisão |
+| INTERNAL | Rascunhos e decisões em análise | Somente em .local |
+| PRIVATE | Capturas, identificadores, fotos e configurações pessoais | Fora do repositório, retenção mínima |
+| SECRET | Credenciais e chaves privadas | Cofre externo |
 
-Default to INTERNAL. Promote only after redaction, metadata inspection and human review. Never collect unrelated keyboard input. Exclude raw dumps and screenshots. Ignore rules cannot protect tracked files. Inspect git diff --cached and run tools/check.py before committing. Checks are heuristic. Rotate exposed credentials immediately, suspend distribution, alert the owner and coordinate remediation. Record a sanitized incident. Privacy remediation overrides retention.
+Classifique como INTERNAL em caso de dúvida. Remova dados sensíveis, inspecione metadados e solicite revisão antes de publicar. Nunca capture entradas de outros teclados. O gitignore não protege arquivos rastreados. Confira o índice e execute tools/check.py. As verificações são heurísticas.
 
-Pages publishes only the three reviewed website files. Pull requests receive no deployment credentials. Pin third-party actions by commit. Treat device macros and incoming contributions as untrusted.
+Revogue credenciais expostas imediatamente, suspenda a distribuição, alerte o titular e registre o incidente sanitizado. Privacidade prevalece sobre retenção de histórico. Apenas os três arquivos permitidos do site entram no Pages. PRs não recebem credenciais de implantação. Fixe Actions por SHA e trate macros e contribuições como entradas não confiáveis.
+
+English • Report privately via GitHub Security Advisories. Never publish sensitive evidence.
