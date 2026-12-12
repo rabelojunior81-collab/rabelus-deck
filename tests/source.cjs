@@ -6,7 +6,7 @@ const os=require('node:os');
 const cwd=fs.mkdtempSync(path.join(os.tmpdir(),'deck-'));
 try {
   for(const name of execFileSync('git',['ls-files','-z']).toString().split('\0').filter(Boolean)){
-    if(!name.endsWith('.md')&&!name.startsWith('website/')) continue;
+    if(!name) continue;
     fs.mkdirSync(path.join(cwd,path.dirname(name)),{recursive:true});
     fs.copyFileSync(name,path.join(cwd,name));
   }

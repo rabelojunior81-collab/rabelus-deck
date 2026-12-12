@@ -10,11 +10,13 @@ const files = new Set(execFileSync('git',['ls-files','-z']).toString().split('\0
 const groups = {
   Bancada: {
     pesquisa:'docs/research/register.md',
+    dependabot:'docs/research/dependabot.md',
     dispositivo:'hardware/devices/ch57x-1189-8890/README.md',
     experimento:'records/experiments/EXP-0001.md'
   },
   Projeto: {
     documentacao:'docs/index.md', estado:'STATUS.md', plano:'ROADMAP.md',
+    pendencias:'planning/backlog/README.md',
     brainstorm:'docs/brainstorm/BRAIN-0001.md', simulador:'docs/specifications/SPEC-0001.md'
   },
   Comunidade: {
@@ -25,6 +27,7 @@ const groups = {
   Arquivo: {
     historico:'CHANGELOG.md', 'adr-0001':'docs/decisions/ADR-0001.md','adr-0002':'docs/decisions/ADR-0002.md',
     'sprint-000':'planning/sprints/000-foundation/README.md','sprint-001':'planning/sprints/001-quality/README.md',
+    'sprint-003':'planning/sprints/003-dependabot/README.md',
     'sprint-002':'planning/sprints/002-caderno/README.md','teste-0001':'records/validations/TEST-0001.md',
     'teste-0002':'records/validations/TEST-0002.md'
   }

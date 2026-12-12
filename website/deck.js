@@ -16,7 +16,7 @@ if (english) {
   get('#language').lang = 'pt-BR';
   get('#language').textContent = 'Português';
   get('header a').textContent = 'Research';
-  get('small').textContent = '● RESEARCH PREVIEW  /  0.3.0';
+  get('small').textContent = '● RESEARCH PREVIEW  /  0.3.1';
   get('p').textContent = 'Six keys and a dial for your Linux workspace. Explore how one hand could control sound, edit audio or navigate code on Omarchy.';
   get('nav').ariaLabel = 'Simulated profile';
   modes.forEach((button,i)=>button.textContent=['Desktop','Studio','Code'][i]);

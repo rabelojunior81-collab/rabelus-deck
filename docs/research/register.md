@@ -15,6 +15,10 @@ O que seis teclas e um dial revelam ao Linux? Este registro de 12/12/2026 separa
 
 Para reproduzir, confira os descritores sysfs, hyprctl devices -j, hyprctl binds -j e xkbcli compile-keymap com o layout ativo. Os endereços podem mudar após reconexão. Remova dados pessoais antes de compartilhar.
 
+## Manutenção do laboratório
+
+[RES-0009 • Dependabot sob fiscalização](dependabot.md) investiga como as próprias ferramentas de publicação são atualizadas e auditadas.
+
 ## Como ler as evidências
 
 Observado indica evidência direta. Verificado exige repetição com resultado. Documentado cita fonte. Inferido interpreta sinais. Proposto indica uma opção em discussão.

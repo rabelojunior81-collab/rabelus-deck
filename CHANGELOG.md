@@ -35,3 +35,7 @@ Pesquisa e Documentação são compiladas das fontes Markdown. O leitor oferece 
 
 ### EVT-0017 • Integração
 O artefato do Pages passa a ser gerado e validado em CI. A evidência de implantação será anexada à release.
+
+## 2026-12-12 • 0.3.1 • SPR-003 • EVT-0018 a EVT-0020
+
+Publicada a pesquisa RES-0009. Ativada a fiscalização diária local do Dependabot. As seis execuções da referência manual reproduziram EXT-0001. IDEA-0004 permanece aberta para avaliação de Renovate e alternativas.

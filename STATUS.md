@@ -1,7 +1,9 @@
-# 0.3.0 • Caderno público
+# 0.3.1 • Fiscalização de dependências
 
-A [Sprint 002](planning/sprints/002-caderno/README.md) reúne Pesquisa e Documentação em uma publicação gerada. Para fazer mudanças, siga o [guia editorial](docs/methodology/site.md). Consulte as notas da versão e os últimos eventos antes de abrir uma sessão.
+A [Sprint 003](planning/sprints/003-dependabot/README.md) registra a [pesquisa do Dependabot](docs/research/dependabot.md) e a rotina local de auditoria. [EXT-0001](docs/quality/EXT-0001.md) segue aberta sob autorização específica de publicação. Conferir a primeira coleta automática e acompanhar novas execuções. A avaliação de Renovate permanece no [backlog](planning/backlog/README.md).
 
-[EXT-0001](docs/quality/EXT-0001.md) permanece aberta. O mantenedor autorizou publicar o site com verificações próprias aprovadas. Antes de outra entrega, repetir a auditoria dos serviços externos e registrar os resultados.
+## Próxima sessão
 
-Próxima pauta • retomar o [Brainstorm](docs/brainstorm/BRAIN-0001.md) com foco em roteamento reversível, seleção de perfis e isolamento. Nenhum ensaio físico realizado nesta sprint.
+Retomar [BRAIN-0001](docs/brainstorm/BRAIN-0001.md). Antes de definir linguagem, serviço ou atalhos, revisar com o proprietário o isolamento do [EXP-0001](records/experiments/EXP-0001.md). Mapear as seis teclas, os dois sentidos do dial e seu possível clique. Registrar os resultados por posição e interface. Não gravar no dispositivo.
+
+Depois da caracterização, especificar um único gesto reversível, seu teste de aceitação, o isolamento do teclado principal e a desativação do protótipo. Consultar a última release e eventos antes de reservar tarefas.
