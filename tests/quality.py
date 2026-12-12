@@ -13,3 +13,10 @@ class Quality(unittest.TestCase):
         with self.assertRaises(ValueError):
             check([], lambda _: [])
         check([job], lambda _: [])
+
+    def test_logs(self):
+        from tools.annotations import check_log
+        for text in ['DeprecationWarning: obsolete', 'npm WARN dependency', 'warning: check', '##[error]']:
+            with self.assertRaises(ValueError):
+                check_log(text)
+        check_log('tar --warning=no-unknown-keyword')

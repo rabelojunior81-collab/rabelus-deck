@@ -3,6 +3,15 @@ import json
 import os
 import subprocess
 import sys
+import re
+
+def check_log(log):
+    # Reconhecer mensagens emitidas, sem confundir argumentos como --warning=...
+    pattern = r'(?i)(?<![-\w])(?:[a-z]*warning|warn|deprecated)(?=[: \t]|$)|##\[error\]'
+    for line in log.splitlines():
+        if re.search(pattern, line):
+            raise ValueError('Aviso ou erro no log. Inspecione o job de origem.')
+
 
 def pages(path, key=None):
     raw = subprocess.check_output(['gh', 'api', '--paginate', '--slurp', path])
@@ -28,3 +37,8 @@ if __name__ == '__main__':
     if {j['name'] for j in selected} != set(sys.argv[1:]):
         sys.exit('Job ausente')
     check(selected, lambda j: pages(j['check_run_url'] + '/annotations?per_page=100'))
+
+    for job in selected:
+        log = subprocess.check_output(['gh', 'api', f"{repo}/actions/jobs/{job['id']}/logs"])
+        check_log(log.decode(errors='replace'))
+        print(job['name'], '• log OK')
