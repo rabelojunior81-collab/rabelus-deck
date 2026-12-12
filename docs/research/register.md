@@ -1,6 +1,6 @@
-# Pesquisa inicial • 12/12/2026
+# Pesquisa
 
-Reconstrução sanitizada. Fotos e registros brutos permanecem privados.
+O que seis teclas e um dial revelam ao Linux? Este registro de 12/12/2026 separa o que vimos na bancada das hipóteses que ainda precisamos testar. Fotos e registros brutos permanecem privados.
 
 | Registro | Evidência | Resultado e limites |
 |---|---|---|
@@ -14,3 +14,9 @@ Reconstrução sanitizada. Fotos e registros brutos permanecem privados.
 | RES-0008 | Proposto | Encaminhar eventos para perfis conforme o aplicativo. Testar duplicidade, foco, retenção e desconexão. |
 
 Para reproduzir, confira os descritores sysfs, hyprctl devices -j, hyprctl binds -j e xkbcli compile-keymap com o layout ativo. Os endereços podem mudar após reconexão. Remova dados pessoais antes de compartilhar.
+
+## Como ler as evidências
+
+Observado indica evidência direta. Verificado exige repetição com resultado. Documentado cita fonte. Inferido interpreta sinais. Proposto indica uma opção em discussão.
+
+Consulte a [ficha USB](../../hardware/devices/ch57x-1189-8890/README.md) ou avance para o [experimento planejado](../../records/experiments/EXP-0001.md).

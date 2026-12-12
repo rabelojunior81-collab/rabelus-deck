@@ -1,5 +1,7 @@
-# 0.2.0 • Revisão da fundação
+# 0.3.0 • Caderno público
 
-PT-BR é o padrão. [SPR-001](planning/sprints/001-quality/README.md) e [TEST-0002](records/validations/TEST-0002.md) documentam as mudanças. A entrega depende de aprovação no conjunto de PRs da sprint, auditoria de implantação e tag v0.2.0. Consulte a publicação e os eventos posteriores antes de assumir tarefas.
+A [Sprint 002](planning/sprints/002-caderno/README.md) reúne Pesquisa e Documentação em uma publicação gerada. Para fazer mudanças, siga o [guia editorial](docs/methodology/site.md). Consulte as notas da versão e os últimos eventos antes de abrir uma sessão.
 
-Após a entrega, retomar [BRAIN-0001](docs/brainstorm/BRAIN-0001.md) com o mantenedor. Priorizar roteamento reversível, seleção de perfis e isolamento. EXP-0001 segue planejado. Nenhuma autorização para gravar no dispositivo ou instalar serviços.
+[EXT-0001](docs/quality/EXT-0001.md) permanece aberta. O mantenedor autorizou publicar o site com verificações próprias aprovadas. Antes de outra entrega, repetir a auditoria dos serviços externos e registrar os resultados.
+
+Próxima pauta • retomar o [Brainstorm](docs/brainstorm/BRAIN-0001.md) com foco em roteamento reversível, seleção de perfis e isolamento. Nenhum ensaio físico realizado nesta sprint.

@@ -9,3 +9,5 @@ PT-BR é o idioma padrão. Mantenha README e simulador em português e inglês. 
 5. Use as versões estáveis mais recentes. Confira dependências diretas e indiretas, runtimes e publicação. Execute python3 tools/check.py com a base do PR e a suíte de CONTRIBUTING.md. Revise o índice e metadados.
 6. **Qualquer falha ou aviso reprova a entrega.** Investigue, documente, corrija e teste novamente. Confira logs e anotações inclusive após o deploy. Nunca silencie o alerta ou flexibilize o teste para passar. Havendo bloqueio ou ambiguidade, solicite revisão do mantenedor antes de aprovar.
 7. Acrescente eventos e CHANGELOG.md. Atualize STATUS.md, libere os caminhos e registre evidências e próxima ação. Preserve o histórico.
+
+8. Classifique ocorrências por origem conforme GOVERNANCE.md. Antes de cada entrega audite os fluxos externos com tools.external e registre a amostra. Consulte docs/quality/EXT-0001.md para os limites da autorização do mantenedor.

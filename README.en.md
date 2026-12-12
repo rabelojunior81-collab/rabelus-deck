@@ -9,7 +9,7 @@
 <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-f6b879?style=flat-square"></a>
 </p>
 
-<p align="center"><a href="https://rabelojunior81-collab.github.io/rabelus-deck/?lang=en"><strong>▶ Try the simulator</strong></a>　·　<a href="docs/index.md">Field notes (PT-BR)</a>　·　<a href="https://github.com/rabelojunior81-collab/rabelus-deck/discussions">Community</a></p>
+<p align="center"><a href="https://rabelojunior81-collab.github.io/rabelus-deck/?lang=en"><strong>▶ Try the simulator</strong></a>　·　<a href="https://rabelojunior81-collab.github.io/rabelus-deck/pesquisa/">Research (PT-BR)</a>　·　<a href="https://rabelojunior81-collab.github.io/rabelus-deck/documentacao/">Documentation (PT-BR)</a>　·　<a href="https://github.com/rabelojunior81-collab/rabelus-deck/discussions">Community</a></p>
 
 ## Can a volume dial browse files?
 
@@ -49,13 +49,15 @@ A separate keyboard sent reversed Print Screen and Scroll Lock codes. A device-s
 
 ## Run locally
 
-Open [website/index.html](website/index.html) from your clone or serve it on loopback with Python 3.
+Build the preview and documentation with Git, current stable Node, npm and Python 3.
 
 ```sh
 git clone https://github.com/rabelojunior81-collab/rabelus-deck.git
 cd rabelus-deck
 python3 tools/check.py
-python3 -m http.server 8080 --bind 127.0.0.1 --directory website
+npm ci --ignore-scripts
+npm run build
+python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
 Visit [localhost:8080](http://127.0.0.1:8080) and choose English. See [contributing](CONTRIBUTING.md) for browser tests.

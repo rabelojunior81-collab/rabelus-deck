@@ -1,5 +1,11 @@
 {
   "name": "rabelus-deck-preview",
   "private": true,
-  "devDependencies": {"playwright-core": "1.66.0"}
+  "devDependencies": {
+    "markdown-it": "15.0.3",
+    "playwright-core": "1.66.0"
+  },
+  "scripts": {
+    "build": "node tools/build.cjs"
+  }
 }

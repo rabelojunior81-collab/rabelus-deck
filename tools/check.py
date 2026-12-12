@@ -10,7 +10,7 @@ def require(ok, message):
         sys.exit(message)
 
 paths = set(git('ls-files', '-z').decode().strip('\0').split('\0'))
-site = {'website/index.html', 'website/deck.css', 'website/deck.js'}
+site = {'website/index.html', 'website/deck.css', 'website/deck.js','website/reader.css','website/reader.js'}
 require({p for p in paths if p.startswith('website/')} == site, 'Unexpected Pages payload')
 require({'AGENTS.md','STATUS.md','CHANGELOG.md','SECURITY.md','README.md','LICENSE'} <= paths, 'Missing core file')
 for p in sorted(paths):
