@@ -7,3 +7,6 @@ Initialized independent Git scope, publication boundaries and agent handoff poli
 
 ## 2026-12-12 • EVT-0002
 Captured research, experiment protocol, methodology and open design questions.
+
+## 2026-12-12 • EVT-0003
+Added bilingual introductions and the accessible three-profile simulator.
