@@ -22,3 +22,9 @@ PT-BR passa a ser o padrão. Mantida a edição inglesa. Novas capas, perfis bil
 
 ## 2026-12-12 • 0.2.0 • EVT-0010
 Revisados os guias e modelos em PT-BR. O CI confere a versão estável do Node, audita dependências e avalia anotações antes e depois da implantação. Evidências finais nas notas da versão.
+
+## 2026-12-12 • EVT-0011
+Implantação inicial da revisão reprovada por DEP0040. Substituída a Action de publicação por chamada autenticada à API Pages e ampliado o controle de avisos para logs textuais.
+
+## 2026-12-12 • EVT-0012
+Corrigida leitura de logs coloridos do GitHub CLI. A análise interna remove cores e preserva mensagens sem reproduzir o conteúdo do log no terminal.
