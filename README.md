@@ -9,7 +9,7 @@
 <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-f6b879?style=flat-square"></a>
 </p>
 
-<p align="center"><a href="https://rabelojunior81-collab.github.io/rabelus-deck/"><strong>▶ Experimentar o simulador</strong></a>　·　<a href="docs/index.md">Caderno de pesquisa</a>　·　<a href="https://github.com/rabelojunior81-collab/rabelus-deck/discussions">Conversar com a comunidade</a></p>
+<p align="center"><a href="https://rabelojunior81-collab.github.io/rabelus-deck/"><strong>▶ Experimentar o simulador</strong></a>　·　<a href="https://rabelojunior81-collab.github.io/rabelus-deck/pesquisa/">Pesquisa</a>　·　<a href="https://rabelojunior81-collab.github.io/rabelus-deck/documentacao/">Documentação</a>　·　<a href="https://github.com/rabelojunior81-collab/rabelus-deck/discussions">Conversar com a comunidade</a></p>
 
 ## Um botão de volume também pode percorrer arquivos?
 
@@ -49,13 +49,15 @@ Em outro teclado, as legendas de Print Screen e Scroll Lock estavam invertidas e
 
 ## Experimente em casa
 
-Abra [website/index.html](website/index.html) no navegador a partir de um clone local. Para servir a prévia apenas na sua máquina, use Python 3 na raiz do projeto.
+Para montar o site completo a partir dos documentos, use Git, Node estável, npm e Python 3.
 
 ```sh
 git clone https://github.com/rabelojunior81-collab/rabelus-deck.git
 cd rabelus-deck
 python3 tools/check.py
-python3 -m http.server 8080 --bind 127.0.0.1 --directory website
+npm ci --ignore-scripts
+npm run build
+python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
 Acesse [localhost:8080](http://127.0.0.1:8080). Para reproduzir os testes de interação, consulte o [guia de contribuição](CONTRIBUTING.md).

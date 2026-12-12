@@ -28,3 +28,10 @@ Implantação inicial da revisão reprovada por DEP0040. Substituída a Action d
 
 ## 2026-12-12 • EVT-0012
 Corrigida leitura de logs coloridos do GitHub CLI. A análise interna remove cores e preserva mensagens sem reproduzir o conteúdo do log no terminal.
+
+## 2026-12-12 • 0.3.0 • SPR-002 • EVT-0013 a EVT-0016
+
+Pesquisa e Documentação são compiladas das fontes Markdown. O leitor oferece busca por título, navegação móvel e acesso à fonte. Testes cobrem atualização de conteúdo, links e tratamento de HTML. Auditoria de projeto, infraestrutura e terceiros separada por origem. EXT-0001 segue aberta sob decisão documentada do mantenedor.
+
+### EVT-0017 • Integração
+O artefato do Pages passa a ser gerado e validado em CI. A evidência de implantação será anexada à release.

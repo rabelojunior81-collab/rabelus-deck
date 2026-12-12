@@ -50,9 +50,13 @@ jobs:
           npm ci --ignore-scripts
           npm audit
           npm outdated
-          CHROMIUM="$(command -v google-chrome)" node tests/site.cjs "file://$PWD/website/index.html"
+          npm run build
+          node tests/source.cjs
+          export CHROMIUM="$(command -v google-chrome)"
+          node tests/site.cjs "file://$PWD/dist/index.html"
+          node tests/reader.cjs "file://$PWD/dist/index.html"
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: tar -C website -cf "$RUNNER_TEMP/artifact.tar" index.html deck.css deck.js
+        run: tar -C dist --exclude=.generated -cf "$RUNNER_TEMP/artifact.tar" .
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         id: pack
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

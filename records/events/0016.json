@@ -1,0 +1,1 @@
+{"id":"EVT-0016","time":"2026-12-12T20:36:45Z","session":"SES-0003","sprint":"SPR-002","tasks":"0028","result":"Validados navegação, links e títulos em 320 e 1280 px e simulador em cinco larguras. Testada mutação isolada do Markdown.","evidence":"tests/reader.cjs"}

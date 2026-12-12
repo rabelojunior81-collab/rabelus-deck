@@ -37,3 +37,4 @@ footer{border-top:1px solid var(--line);justify-content:space-between}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 #language{color:var(--accent);border-bottom:1px solid}
 @media(max-width:480px){header{flex-wrap:wrap}strong{width:100%}header a{margin-right:10px}#keys button{font-size:13px}}
+@media(max-width:650px){header{flex-wrap:wrap;gap:12px}strong{width:100%}header a{margin:0}}

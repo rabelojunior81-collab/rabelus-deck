@@ -1,10 +1,26 @@
-# Caderno de pesquisa
+# Documentação
 
-Comece pelo [estado atual](../STATUS.md) e pelo [processo](methodology/process.md). A apresentação está disponível em [português](../README.md) e [inglês](../README.en.md).
+Escolha uma trilha para entender o dispositivo, experimentar o simulador ou contribuir com o Rabelus Deck.
 
-- [Oito linhas de pesquisa](research/register.md) · [Ficha USB](../hardware/devices/ch57x-1189-8890/README.md) · [Experimento planejado](../records/experiments/EXP-0001.md)
-- [Brainstorm](brainstorm/BRAIN-0001.md) · [Aceite do simulador](specifications/SPEC-0001.md)
-- [Decisão inicial](decisions/ADR-0001.md) · [Idioma e qualidade](decisions/ADR-0002.md)
-- [Fundação](../planning/sprints/000-foundation/README.md) · [Revisão](../planning/sprints/001-quality/README.md)
+## Na bancada
 
-Observado indica evidência direta. Verificado exige repetição com resultado. Documentado cita fonte. Inferência interpreta sinais. Hipótese exige teste. Proposta indica uma opção em discussão. Desconhecido indica ausência de evidência.
+- [Pesquisa](research/register.md) reúne as oito descobertas iniciais e seus limites.
+- [Ficha USB](../hardware/devices/ch57x-1189-8890/README.md) descreve as quatro interfaces.
+- [Experimento](../records/experiments/EXP-0001.md) explica como testar os controles com isolamento.
+
+## Do conceito ao protótipo
+
+- [Brainstorm](brainstorm/BRAIN-0001.md) reúne as perguntas de design.
+- [Critérios do simulador](specifications/SPEC-0001.md) definem a experiência de navegação.
+- [Estado atual](../STATUS.md) e [plano do projeto](../ROADMAP.md) indicam o próximo passo.
+
+## Trabalhe com o laboratório
+
+- [Contribuição](../CONTRIBUTING.md), [processo de desenvolvimento](methodology/process.md) e [governança](../GOVERNANCE.md).
+- [Segurança](../SECURITY.md), [conduta](../CODE_OF_CONDUCT.md) e [ocorrência externa](quality/EXT-0001.md).
+- [Como publicar uma página](methodology/site.md) e [histórico de mudanças](../CHANGELOG.md).
+
+## Decisões e sprints
+
+- [Decisão inicial](decisions/ADR-0001.md) e [idioma e qualidade](decisions/ADR-0002.md).
+- [Fundação](../planning/sprints/000-foundation/README.md), [revisão](../planning/sprints/001-quality/README.md) e [caderno](../planning/sprints/002-caderno/README.md).

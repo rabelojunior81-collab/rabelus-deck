@@ -11,6 +11,6 @@ Use Security → Report a vulnerability no GitHub para relatos privados. Se indi
 
 Classifique como INTERNAL em caso de dúvida. Remova dados sensíveis, inspecione metadados e solicite revisão antes de publicar. Nunca capture entradas de outros teclados. O gitignore não protege arquivos rastreados. Confira o índice e execute tools/check.py. As verificações são heurísticas.
 
-Revogue credenciais expostas imediatamente, suspenda a distribuição, alerte o titular e registre o incidente sanitizado. Privacidade prevalece sobre retenção de histórico. Apenas os três arquivos permitidos do site entram no Pages. PRs não recebem credenciais de implantação. Fixe Actions por SHA e trate macros e contribuições como entradas não confiáveis.
+Revogue credenciais expostas imediatamente, suspenda a distribuição, alerte o titular e registre o incidente sanitizado. Privacidade prevalece sobre retenção de histórico. O Pages recebe apenas os cinco recursos do site e o HTML gerado a partir do catálogo público em tools/build.cjs. O diretório dist é recriado antes do empacotamento. Nenhuma pasta de trabalho, dependência ou fonte Markdown é enviada como parte do artefato. PRs não recebem credenciais de implantação. Fixe Actions por SHA e trate macros e contribuições como entradas não confiáveis.
 
 English • Report privately via GitHub Security Advisories. Never publish sensitive evidence.

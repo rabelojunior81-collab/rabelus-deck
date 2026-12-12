@@ -13,7 +13,12 @@ python3 -W error -m unittest discover -s tests -p quality.py
 npm ci --ignore-scripts
 npm audit
 node --check website/deck.js
-CHROMIUM="$(command -v chromium)" node tests/site.cjs "file://$PWD/website/index.html"
+npm outdated
+npm run build
+node tests/source.cjs
+export CHROMIUM="$(command -v chromium)"
+node tests/site.cjs "file://$PWD/dist/index.html"
+node tests/reader.cjs "file://$PWD/dist/index.html"
 ~~~
 
 Inspecione capas, links e navegação por teclado. Revise versões, logs e anotações do GitHub. **Aviso ou falha reprova.** Corrija e repita. Solicite revisão do mantenedor diante de bloqueio ou ambiguidade. Registre o resultado, atualize STATUS.md e preserve o histórico.

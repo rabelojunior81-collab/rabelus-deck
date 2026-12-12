@@ -20,3 +20,13 @@ class Quality(unittest.TestCase):
             with self.assertRaises(ValueError):
                 check_log(text)
         check_log('tar --warning=no-unknown-keyword')
+
+    def test_external(self):
+        from tools.external import review
+        job = {'conclusion':'success'}
+        self.assertEqual(review(job, [], 'rehash: warning: skipping ca-certificates.crt'), {'EXT-0001'})
+        self.assertEqual(review(job, [], 'done'), set())
+        self.assertTrue(review(job, [{'annotation_level':'warning'}], 'done'))
+        self.assertTrue(review(job, [], 'npm WARN unexpected'))
+        with self.assertRaises(ValueError):
+            review(job, [], '')

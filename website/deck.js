@@ -16,7 +16,7 @@ if (english) {
   get('#language').lang = 'pt-BR';
   get('#language').textContent = 'Português';
   get('header a').textContent = 'Research';
-  get('small').textContent = '● RESEARCH PREVIEW  /  0.2.0';
+  get('small').textContent = '● RESEARCH PREVIEW  /  0.3.0';
   get('p').textContent = 'Six keys and a dial for your Linux workspace. Explore how one hand could control sound, edit audio or navigate code on Omarchy.';
   get('nav').ariaLabel = 'Simulated profile';
   modes.forEach((button,i)=>button.textContent=['Desktop','Studio','Code'][i]);
@@ -25,7 +25,7 @@ if (english) {
   get('#plus').ariaLabel = 'Turn right';
   get('footer').firstChild.textContent = 'Independent Omarchy community project ';
   get('footer a').textContent = 'Documentation';
-  get('footer a').href = get('footer a').href.replace('README.md','README.en.md');
+  get('#docs').textContent = 'Documentation';
 }
 let profile, angle = 0;
 function show(text) {
