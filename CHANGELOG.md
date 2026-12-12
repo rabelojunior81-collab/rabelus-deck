@@ -16,3 +16,6 @@ Added history and publication checks, sprint ledger and Pages workflow.
 
 ## 2026-12-12 • 0.1.0 • EVT-0005 / EVT-0006
 Published the research preview. Verified public interaction and rejection of synthetic privacy and history violations. Closed SPR-000 and returned design questions to Brainstorm.
+
+## 2026-12-12 • SPR-001 • EVT-0007 a EVT-0009
+PT-BR passa a ser o padrão. Mantida a edição inglesa. Novas capas, perfis bilíngues e ensaios no Chromium. A execução 49018846310 da fundação continha aviso de Node 20. ADR-0002 impede aceitar esse resultado. Atualizadas as Actions e incluída a verificação das anotações.
