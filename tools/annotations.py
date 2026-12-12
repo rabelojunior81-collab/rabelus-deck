@@ -39,6 +39,6 @@ if __name__ == '__main__':
     check(selected, lambda j: pages(j['check_run_url'] + '/annotations?per_page=100'))
 
     for job in selected:
-        log = subprocess.check_output(['gh', 'api', f"{repo}/actions/jobs/{job['id']}/logs"])
-        check_log(log.decode(errors='replace'))
+        log = subprocess.check_output(['gh', 'api', '--allow-escape-sequences', f"{repo}/actions/jobs/{job['id']}/logs"])
+        check_log(re.sub(r'\x1b\[[0-9;]*m', '', log.decode(errors='replace')))
         print(job['name'], '• log OK')

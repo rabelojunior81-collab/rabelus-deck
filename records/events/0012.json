@@ -1,0 +1,1 @@
+{"id":"EVT-0012","time":"2026-12-12T20:17:38Z","session":"SES-0002","sprint":"SPR-001","tasks":"0025","result":"O gh recusou sequências ANSI na captura de logs. Leitura restrita em memória e remoção de cores. Releitura do job 150783072231 aprovada.","evidence":"tools/annotations.py"}
