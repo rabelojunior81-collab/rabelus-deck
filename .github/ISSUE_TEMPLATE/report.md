@@ -1,6 +1,6 @@
 ---
-name: Research or bug
-about: Report a reproducible observation
+name: Pesquisa ou falha
+about: Relate uma observação reproduzível
 ---
 
-Expected and observed behavior, revision, sanitized steps and limitations. Never include raw input traces. See SECURITY.md for vulnerabilities.
+Resultado esperado e observado, revisão, passos sanitizados e limitações. Não envie registros brutos de entrada. Para vulnerabilidades, leia SECURITY.md.

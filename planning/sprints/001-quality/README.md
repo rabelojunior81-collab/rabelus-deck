@@ -9,3 +9,7 @@
 | 0025 | Conferir clone, PR, implantação, anotações e conteúdo público |
 
 Aprovação exige evidência de todos os controles. Em caso de falha, suspender a entrega, corrigir e repetir. Reversão por novo PR, preservando o histórico.
+
+## Retrospectiva
+
+O resultado agregado da fundação ocultou a depreciação de uma dependência indireta. Agora a revisão combina testes de comportamento, anotações estruturadas e inspeção dos logs. A decisão de idioma foi aplicada também aos modelos de trabalho. Preservamos o histórico prévio. O critério de encerramento é a publicação auditada da versão, registrada nas notas da release.

@@ -1,7 +1,10 @@
-# Field guide
+# Caderno de pesquisa
 
-Start with [current state](../STATUS.md) and [workflow](methodology/process.md).
-Consult the [research register](research/register.md), [device record](../hardware/devices/ch57x-1189-8890/README.md) and [experiment plan](../records/experiments/EXP-0001.md).
-Explore the [brainstorm](brainstorm/BRAIN-0001.md), [decision](decisions/ADR-0001.md), [acceptance contract](specifications/SPEC-0001.md) and [sprint](../planning/sprints/000-foundation/README.md).
+Comece pelo [estado atual](../STATUS.md) e pelo [processo](methodology/process.md). A apresentação está disponível em [português](../README.md) e [inglês](../README.en.md).
 
-Evidence language: observed = seen directly, verified = repeated with a result, documented = attributed to a source, inferred = interpretation, hypothesis = test needed, proposed = design option, unknown = no evidence.
+- [Oito linhas de pesquisa](research/register.md) · [Ficha USB](../hardware/devices/ch57x-1189-8890/README.md) · [Experimento planejado](../records/experiments/EXP-0001.md)
+- [Brainstorm](brainstorm/BRAIN-0001.md) · [Aceite do simulador](specifications/SPEC-0001.md)
+- [Decisão inicial](decisions/ADR-0001.md) · [Idioma e qualidade](decisions/ADR-0002.md)
+- [Fundação](../planning/sprints/000-foundation/README.md) · [Revisão](../planning/sprints/001-quality/README.md)
+
+Observado indica evidência direta. Verificado exige repetição com resultado. Documentado cita fonte. Inferência interpreta sinais. Hipótese exige teste. Proposta indica uma opção em discussão. Desconhecido indica ausência de evidência.

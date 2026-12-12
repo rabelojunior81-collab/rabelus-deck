@@ -1,9 +1,11 @@
-# Rabelus Deck • operating instructions
+# Rabelus Deck • instruções operacionais
 
-This repository has its own scope. Never import identities, private memory or credentials from adjacent projects. Use these instructions in Codex, Claude Code, OpenCode and human handoffs. Point other clients here if discovery is manual.
+PT-BR é o idioma padrão. Mantenha README e simulador em português e inglês. Estas instruções valem para Codex, Claude Code, OpenCode e pessoas. Não importe identidades, memória privada ou credenciais de outros projetos.
 
-1. Read STATUS.md, GOVERNANCE.md, SECURITY.md, docs/index.md and the active sprint. Check git status and the latest events. Record the base commit.
-2. Claim one task and its paths in a distinct session using templates/session.md. Use a branch per task. Coordinate shared paths before editing. Preserve concurrent changes and report conflicts to the maintainer.
-3. Follow docs/methodology/process.md. Label assumptions. Record observable tool, model and effort only. Never publish prompts, hidden reasoning or personal system state.
-4. Keep device access read-only unless separately authorized. No firmware writes, permission changes, background services or remote actions by default.
-5. Run python3 tools/check.py and the applicable acceptance tests. Review staged changes including metadata. Append events and CHANGELOG.md, update STATUS.md and close claims with evidence and next action. Never rewrite historical entries.
+1. Leia STATUS.md, GOVERNANCE.md, SECURITY.md, docs/index.md, sprint ativa e eventos recentes. Confira o estado Git e registre a revisão de origem.
+2. Abra uma sessão com templates/session.md. Reserve tarefa e caminhos em ramo próprio, coordene edições simultâneas e preserve divergências.
+3. Siga docs/methodology/process.md. Registre apenas ferramenta, modelo e esforço observáveis. Não publique conversas, raciocínio interno ou estado pessoal.
+4. Não grave macros, altere permissões ou instale serviços sem autorização específica. Restrinja ações remotas ao escopo solicitado.
+5. Use as versões estáveis mais recentes. Confira dependências diretas e indiretas, runtimes e publicação. Execute python3 tools/check.py com a base do PR e a suíte de CONTRIBUTING.md. Revise o índice e metadados.
+6. **Qualquer falha ou aviso reprova a entrega.** Investigue, documente, corrija e teste novamente. Confira logs e anotações inclusive após o deploy. Nunca silencie o alerta ou flexibilize o teste para passar. Havendo bloqueio ou ambiguidade, solicite revisão do mantenedor antes de aprovar.
+7. Acrescente eventos e CHANGELOG.md. Atualize STATUS.md, libere os caminhos e registre evidências e próxima ação. Preserve o histórico.

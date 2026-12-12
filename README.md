@@ -3,10 +3,10 @@
 <p align="center"><strong>Português (Brasil)</strong>　·　<a href="README.en.md">English</a></p>
 
 <p align="center">
-<a href="https://github.com/rabelojunior81-collab/rabelus-deck/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/rabelojunior81-collab/rabelus-deck?style=flat-square&amp;color=a5df87&amp;label=versão"></a>
+<a href="https://github.com/rabelojunior81-collab/rabelus-deck/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/rabelojunior81-collab/rabelus-deck?style=flat-square&amp;color=a5df87&amp;label=vers%C3%A3o"></a>
 <a href="https://github.com/rabelojunior81-collab/rabelus-deck/actions/workflows/pages.yml"><img alt="Verificação e publicação" src="https://github.com/rabelojunior81-collab/rabelus-deck/actions/workflows/pages.yml/badge.svg?branch=main"></a>
 <img alt="Omarchy e Hyprland" src="https://img.shields.io/badge/Omarchy-Hyprland-93bcff?style=flat-square">
-<a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licença-MIT-f6b879?style=flat-square"></a>
+<a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-f6b879?style=flat-square"></a>
 </p>
 
 <p align="center"><a href="https://rabelojunior81-collab.github.io/rabelus-deck/"><strong>▶ Experimentar o simulador</strong></a>　·　<a href="docs/index.md">Caderno de pesquisa</a>　·　<a href="https://github.com/rabelojunior81-collab/rabelus-deck/discussions">Conversar com a comunidade</a></p>

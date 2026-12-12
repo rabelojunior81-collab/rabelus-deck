@@ -19,3 +19,6 @@ Published the research preview. Verified public interaction and rejection of syn
 
 ## 2026-12-12 • SPR-001 • EVT-0007 a EVT-0009
 PT-BR passa a ser o padrão. Mantida a edição inglesa. Novas capas, perfis bilíngues e ensaios no Chromium. A execução 49018846310 da fundação continha aviso de Node 20. ADR-0002 impede aceitar esse resultado. Atualizadas as Actions e incluída a verificação das anotações.
+
+## 2026-12-12 • 0.2.0 • EVT-0010
+Revisados os guias e modelos em PT-BR. O CI confere a versão estável do Node, audita dependências e avalia anotações antes e depois da implantação. Evidências finais nas notas da versão.

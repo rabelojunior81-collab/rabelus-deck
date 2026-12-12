@@ -8,6 +8,10 @@ permissions:
   contents: read
   actions: read
   checks: read
+env:
+  GIT_CONFIG_COUNT: '1'
+  GIT_CONFIG_KEY_0: init.defaultBranch
+  GIT_CONFIG_VALUE_0: main
 jobs:
   testes:
     runs-on: ubuntu-latest
@@ -16,9 +20,15 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - name: Identificar o Node estável mais recente
+        id: stable
+        run: |
+          set -euo pipefail
+          version=$(curl -fsSL --retry 3 https://nodejs.org/dist/index.json | jq -er '[.[] | .version | select(test("^v[0-9]+[.][0-9]+[.][0-9]+$"))][0]')
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '26.x'
+          node-version: ${{ steps.stable.outputs.version }}
           check-latest: true
           package-manager-cache: false
       - name: Validar índice, histórico e simulador
@@ -26,6 +36,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           set -euo pipefail
+          test "$(node --version)" = "${{ steps.stable.outputs.version }}"
           node --version
           if [[ -z "$BASE" || "$BASE" =~ ^0+$ ]]; then
             python3 tools/check.py
@@ -35,6 +46,8 @@ jobs:
           python3 -W error -m unittest discover -s tests -p quality.py
           node --check website/deck.js
           npm ci --ignore-scripts
+          npm audit
+          npm outdated
           CHROMIUM="$(command -v google-chrome)" node tests/site.cjs "file://$PWD/website/index.html"
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: tar -C website -cf "$RUNNER_TEMP/artifact.tar" index.html deck.css deck.js

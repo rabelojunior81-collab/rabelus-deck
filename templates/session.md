@@ -1,4 +1,7 @@
-# SES-ID • open / closed
-Actor, harness, observable model and effort, UTC start, base, branch, sprint, task, claimed paths, dependencies.
-During: event IDs, evidence, conflicts, decisions.
-Close: revision, validation, residual risk, released paths, UTC end, next action.
+# SES-ID • abertura e encerramento
+
+Responsável, ferramenta, modelo e esforço observáveis, início UTC, revisão, ramo, sprint, tarefa, caminhos e dependências.
+
+Durante • eventos, evidências, conflitos e decisões.
+
+Encerramento • revisão, validação, riscos, caminhos liberados, fim UTC e continuidade.

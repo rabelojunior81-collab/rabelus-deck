@@ -1,5 +1,5 @@
-# Community agreement
+# Convivência
 
-Respect identities, access needs and differing experience. Critique the work with evidence. No harassment, intimidation, discrimination, unsolicited private contact or publication of personal information. Applies to project spaces and representation elsewhere.
+Respeite identidades, acessibilidade e diferentes níveis de experiência. Critique o trabalho com evidências. Assédio, intimidação, discriminação, contato privado indesejado e exposição de informações pessoais são proibidos nos espaços do projeto e ao representá-lo.
 
-Report privately to the repository owner through a private contact listed on their GitHub profile. If unavailable, request private contact without incident details. Maintainers protect confidentiality, hear each side and may warn, restrict or remove participants. Request reconsideration with new evidence from an uninvolved reviewer.
+Relate incidentes ao mantenedor por canal privado. Se indisponível, peça contato sem divulgar detalhes. A equipe preservará o sigilo, ouvirá os envolvidos e poderá advertir, restringir ou remover participantes. Peça reconsideração a um revisor independente com novas evidências.
