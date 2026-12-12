@@ -10,3 +10,6 @@ Captured research, experiment protocol, methodology and open design questions.
 
 ## 2026-12-12 • EVT-0003
 Added bilingual introductions and the accessible three-profile simulator.
+
+## 2026-12-12 • EVT-0004
+Added history and publication checks, sprint ledger and Pages workflow.

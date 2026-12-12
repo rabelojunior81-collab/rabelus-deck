@@ -1,0 +1,1 @@
+{"id":"EVT-0004","time":"2026-12-12T19:51:24Z","session":"SES-0001","sprint":"SPR-000","tasks":"014–015","result":"Added indexed-file checks and three-file Pages allowlist.","evidence":"tools/check.py"}
