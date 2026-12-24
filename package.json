@@ -2,7 +2,7 @@
   "name": "rabelus-deck-preview",
   "private": true,
   "devDependencies": {
-    "markdown-it": "15.0.3",
+    "markdown-it": "15.2.0",
     "playwright-core": "1.66.0"
   },
   "scripts": {
